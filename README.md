@@ -1,16 +1,42 @@
-# React + Vite
+⚽ FIFA Player Cards (React + Vite + Tailwind)
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple React application that displays FIFA player cards using Vite and Tailwind CSS.
+Each player is rendered dynamically from a data file using reusable components.
 
-Currently, two official plugins are available:
+🚀 Features
+🎴 Simple and responsive player card UI
+📦 Render players dynamically using .map()
+🧩 Reusable Player component
+🧠 Props destructuring
+🔁 Use of spread operator
+🛡️ Default props for fallback values
+🎨 Styled with Tailwind CSS
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
 
-## React Compiler
+🧩 Components
+Player.jsx
+Displays a single player card
+Uses props destructuring
+Includes default props
+Styled with Tailwind
+Uses some inline styling (card width)
+PlayersList.jsx
+Imports player data
+Uses .map() to render all players
+Passes props using the spread operator
+🏠 App Component
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+The root component (App.jsx) imports and renders the PlayersList component.
 
-## Expanding the ESLint configuration
+💡 Future Improvements
+⭐ Add player ratings
+🔍 Search functionality
+❤️ Favorite players feature
+📱 Improve mobile responsiveness
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+🙌 Author
+Madjid
+
+📄 License
+
+This project is open-source and available under the MIT License.
